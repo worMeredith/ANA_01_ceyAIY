@@ -11,5 +11,5 @@
 *pyc
 
 # input output folders
-# raw_data/
-# results/
+raw_data/
+results/

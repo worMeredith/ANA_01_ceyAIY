@@ -24,36 +24,18 @@ The checklist below outlines the steps to initiate an experiment repository in a
 
 Please **check off** the tick boxes with an 'x' as you go. This repository assumes elementary knowledge of python and git.
 
-### If you have not already forked the punctalyze repository:
-- [ ] fork the core pipeline if you have not already
-        visit the [punctalyze](https://github.com/ocarmo/punctalyze) and click **"Fork"**
-        this gives you a personal copy at `https://github.com/YOUR_USERNAME/punctalyze`
-- [ ] clone your fork locally by clicking **"<>Code"** at the top right of the GitHub page, then **"Open with GitHub Desktop"**
-- [ ] select your local path and open the repo by clicking the **"open in VS Code"** option
-- [ ] continue to the checklist below
-
 ### If you already forked punctalyze: make your own image analysis repo
-- [ ] click the **"Use this template"** button at the top right of this template repository
-- [ ] name your project and click **"Create repository from template"**
-- [ ] clone onto your local device
-- [ ] open this repository (which you just cloned) in VS Code or your editor of choice
-- [ ] uncomment raw_data folders in gitignore 
-- [ ] delete placeholder files raw_data folders
+- [x] click the **"Use this template"** button at the top right of this template repository
+- [x] name your project and click **"Create repository from template"**
+- [x] clone onto your local device
+- [x] open this repository (which you just cloned) in VS Code or your editor of choice
+- [x] uncomment raw_data folders in gitignore 
+- [x] delete placeholder files raw_data folders
 - [ ] import the editable analysis submodule in vscode terminal
 ~~~ 
-git submodule add https://github.com/YOUR_USERNAME/punctalyze.git punctalyze 
-~~~
-^^^ this adds your forked 'punctalyze' pipeline to this experiment repository
-~~~ 
-git submodule add -b branch_name https://github.com/YOUR_USERNAME/punctalyze punctalyze 
+git submodule add -b CEY-1-learning-memory https://github.com/Mubtasim99/mubpunctalyze.git punctalyze 
 ~~~
 ^^^^ this adds your forked 'punctalyze' pipeline to this experiment repository, specifically the branch specified with '-b <branch_name>'
-
-- [ ] navigate to the submodule and add a new branch unique to this analysis (if you don't already have one)
-~~~
-cd punctalyze
-git checkout -b dev_branch_name
-~~~
 - [ ] update *header* at top of README.md and *experiment details* below
 - [ ] upload raw data, or update the input_path in ```1_initial_cleanup.py```
 
